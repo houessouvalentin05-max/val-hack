@@ -1,0 +1,29 @@
+{
+  "applications": [
+    {
+      "id": "1",
+      "company": "TechCorp",
+      "position": "Développeur React",
+      "status": "Accepté"
+    },
+    {
+      "id": "2",
+      "company": "dyvox7",
+      "positions": "cybersecurité",
+      "statut": "En attente"
+    },
+    {
+      "id": "3",
+      "company": "DataAnalytics",
+      "position": "Analyste de données",
+      "status": "Rejeté"
+    },
+    {
+      "company": "ecobank",
+      "position": "analyst",
+      "status": "En attente",
+      "id": "HMbpPvR510c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
